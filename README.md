@@ -1,216 +1,234 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020402,35:101C0B,70:42651B,100:B8F747&height=240&section=header&text=SUJITH%20S.S.&fontSize=75&fontColor=F5F5F0&animation=fadeIn&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE%20%2F%2F%20BUILDING%20THE%20FUTURE&descSize=15&descAlignY=60&descColor=B8F747" width="100%"/>
+<img src="assets/sujith-cinematic-banner.gif" width="100%" alt="Sujith S.S. Cinematic Banner"/>
 
 <br/>
 
-# BUILDING INTELLIGENCE.
-# <span style="color:#B8F747">ENGINEERING TOMORROW.</span>
+**ASPIRING SOFTWARE ENGINEER**
 
-### ASPIRING SOFTWARE ENGINEER · AI & DATA SCIENCE · FULL STACK
+`AI & DATA SCIENCE` · `FULL-STACK DEVELOPER`
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-B8F747?style=for-the-badge&logo=vercel&logoColor=050605)](https://sujith-portfolio-sepia.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111811?style=for-the-badge&logo=linkedin&logoColor=B8F747)](https://www.linkedin.com/in/sujith-ss-09a356380/)
-[![Email](https://img.shields.io/badge/CONTACT-111811?style=for-the-badge&logo=gmail&logoColor=B8F747)](mailto:sujithwork25@gmail.com)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=B8F747&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" />
+[![GitHub](https://img.shields.io/badge/GitHub-641E32?style=flat-square&logo=github&logoColor=FFF5E8)](https://github.com/sujithtech07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-641E32?style=flat-square&logo=linkedin&logoColor=FFF5E8)](https://www.linkedin.com/in/sujith-ss-09a356380/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-641E32?style=flat-square&logo=vercel&logoColor=FFF5E8)](https://sujith-portfolio-sepia.vercel.app)
 
 </div>
 
 ---
 
-<div align="center">
+## `01 / ABOUT ME`
 
-`01 / THE DEVELOPER`
+```bash
+$ whoami
 
-</div>
+Sujith S.S.
+Aspiring Software Engineer
+AI & Data Science | Full-Stack Developer
 
-## WHO AM I?
+$ cat about.txt
 
-I'm **Sujith S.S.**, an aspiring software engineer at **Sri Shakthi Institute of Engineering and Technology**.
+I'm an aspiring software engineer passionate about
+Artificial Intelligence, Data Science, and Full-Stack
+Development.
 
-Passionate about creating intelligent applications, exploring emerging technologies, and transforming innovative ideas into real-world solutions.
+I enjoy building innovative projects, exploring new
+technologies, and turning ideas into real-world
+applications.
 
-- Exploring Artificial Intelligence and Data Science.
-- Building full-stack and AI-powered applications.
-- Interested in NLP, LLMs and Computer Vision.
-- Constantly experimenting with new technologies.
+$ echo "Always learning. Always building."
+```
 
-> **"Think beyond limits. Build beyond imagination."**
-
----
-
-<div align="center">
-
-`02 / TECHNOLOGY ECOSYSTEM`
-
-</div>
-
-## TECH ARSENAL
-
-**// PROGRAMMING LANGUAGES**
-
-![Python](https://img.shields.io/badge/Python-050805?style=for-the-badge&logo=python&logoColor=B8F747)
-![JavaScript](https://img.shields.io/badge/JavaScript-050805?style=for-the-badge&logo=javascript&logoColor=B8F747)
-![SQL](https://img.shields.io/badge/SQL-050805?style=for-the-badge&logo=postgresql&logoColor=B8F747)
-
-**// FRONTEND & MOBILE**
-
-![React](https://img.shields.io/badge/React-050805?style=for-the-badge&logo=react&logoColor=B8F747)
-![HTML5](https://img.shields.io/badge/HTML5-050805?style=for-the-badge&logo=html5&logoColor=B8F747)
-![CSS3](https://img.shields.io/badge/CSS3-050805?style=for-the-badge&logo=css3&logoColor=B8F747)
-![TypeScript](https://img.shields.io/badge/TypeScript-050805?style=for-the-badge&logo=typescript&logoColor=B8F747)
-![Flutter](https://img.shields.io/badge/Flutter-050805?style=for-the-badge&logo=flutter&logoColor=B8F747)
-![Dart](https://img.shields.io/badge/Dart-050805?style=for-the-badge&logo=dart&logoColor=B8F747)
-
-**// BACKEND & DATABASE**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-050805?style=for-the-badge&logo=fastapi&logoColor=B8F747)
-![Supabase](https://img.shields.io/badge/Supabase-050805?style=for-the-badge&logo=supabase&logoColor=B8F747)
-
-**// DEVELOPER TOOLS**
-
-![Git](https://img.shields.io/badge/Git-050805?style=for-the-badge&logo=git&logoColor=B8F747)
-![GitHub](https://img.shields.io/badge/GitHub-050805?style=for-the-badge&logo=github&logoColor=B8F747)
-![VS Code](https://img.shields.io/badge/VS_Code-050805?style=for-the-badge&logo=visualstudiocode&logoColor=B8F747)
-![Vercel](https://img.shields.io/badge/Vercel-050805?style=for-the-badge&logo=vercel&logoColor=B8F747)
+- 🎓 **Education:** Sri Shakthi Institute of Engineering and Technology
+- 💡 **Interests:** Artificial Intelligence, Data Science, Full-Stack Development
+- 📚 **Currently Learning:** AI Integration & Full-Stack Development
+- 🚀 **Current Project:** Thelix AI – AI-powered Cybersecurity Assistant
+- ✨ **Fun Fact:** I love turning creative ideas into real-world tech projects.
 
 ---
 
-<div align="center">
+## `02 / TECHNICAL EXPERTISE`
 
-`03 / SELECTED WORKS`
+### Programming Languages
 
-# FEATURED PROJECTS
+<div align="left">
+
+![Python](https://img.shields.io/badge/Python-641E32?style=flat-square&logo=python&logoColor=FFF5E8)
+![JavaScript](https://img.shields.io/badge/JavaScript-641E32?style=flat-square&logo=javascript&logoColor=FFF5E8)
+![SQL](https://img.shields.io/badge/SQL-641E32?style=flat-square&logo=postgresql&logoColor=FFF5E8)
 
 </div>
 
-## 01 — THELIX AI
+### Frontend Development
 
-**AI-POWERED CYBERSECURITY MOBILE APPLICATION**
+![React](https://img.shields.io/badge/React.js-641E32?style=flat-square&logo=react&logoColor=FFF5E8)
+![HTML](https://img.shields.io/badge/HTML5-641E32?style=flat-square&logo=html5&logoColor=FFF5E8)
+![CSS](https://img.shields.io/badge/CSS3-641E32?style=flat-square&logo=css3&logoColor=FFF5E8)
+![TypeScript](https://img.shields.io/badge/TypeScript-641E32?style=flat-square&logo=typescript&logoColor=FFF5E8)
 
-<sub>FRONTEND LEAD</sub>
+### Backend Development
 
-Building an AI-powered mobile application focused on detecting cybersecurity threats, integrated with a FastAPI backend.
+![Python](https://img.shields.io/badge/Python-641E32?style=flat-square&logo=python&logoColor=FFF5E8)
+![FastAPI](https://img.shields.io/badge/FastAPI-641E32?style=flat-square&logo=fastapi&logoColor=FFF5E8)
+
+### Database
+
+![Supabase](https://img.shields.io/badge/Supabase-641E32?style=flat-square&logo=supabase&logoColor=FFF5E8)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-641E32?style=flat-square&logo=git&logoColor=FFF5E8)
+![GitHub](https://img.shields.io/badge/GitHub-641E32?style=flat-square&logo=github&logoColor=FFF5E8)
+![VS Code](https://img.shields.io/badge/VS_Code-641E32?style=flat-square&logo=visualstudiocode&logoColor=FFF5E8)
+![Vercel](https://img.shields.io/badge/Vercel-641E32?style=flat-square&logo=vercel&logoColor=FFF5E8)
+![Antigravity](https://img.shields.io/badge/Google_Antigravity-641E32?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-641E32?style=flat-square&logo=anthropic&logoColor=FFF5E8)
+
+---
+
+## `03 / FEATURED PROJECTS`
+
+### PROJECT 01 — FRONTEND LEAD
+
+# THELIX AI
+
+**AI-Powered Mobile Application**
+
+Leading frontend development of an AI-powered mobile application using Flutter and Dart, integrated with a FastAPI backend.
 
 **KEY CONTRIBUTIONS**
-- Riverpod state management and authentication flows.
-- Navigation using GoRouter.
-- Secure JWT storage with Flutter Secure Storage.
-- Material Design 3 interface.
-- Figma design handoff and Lottie animations.
 
-`FLUTTER` `DART` `RIVERPOD` `GOTOROUTER` `FASTAPI` `FIGMA`
+- Implemented state management and authentication flows with Riverpod.
+- Built navigation using GoRouter.
+- Implemented secure JWT storage with Flutter Secure Storage.
+- Followed Material Design 3 principles.
+- Used Figma for design handoff and Lottie for animations.
+
+**TECHNOLOGY STACK**
+
+![Flutter](https://img.shields.io/badge/Flutter-641E32?style=flat-square&logo=flutter&logoColor=FFF5E8)
+![Dart](https://img.shields.io/badge/Dart-641E32?style=flat-square&logo=dart&logoColor=FFF5E8)
+![FastAPI](https://img.shields.io/badge/FastAPI-641E32?style=flat-square&logo=fastapi&logoColor=FFF5E8)
+![Figma](https://img.shields.io/badge/Figma-641E32?style=flat-square&logo=figma&logoColor=FFF5E8)
+
+`Riverpod` `GoRouter` `Flutter Secure Storage` `Lottie`
 
 ---
 
-## 02 — DATLY
+### PROJECT 02 — NLP & LLM APPLICATION
 
-**REGIONAL-LANGUAGE AI DATA ANALYST**
+# DATLY
 
-An NLP and LLM-powered application that allows users to interact with datasets through voice or text in their preferred regional language.
+**Regional-Language AI Data Analyst**
+
+An NLP and LLM-powered data analyst application that allows users to ask questions about datasets through voice or text in their preferred regional language.
+
+The application returns meaningful insights and visualizations, making data analysis more accessible beyond English-speaking users.
 
 **KEY CONTRIBUTIONS**
-- Regional-language voice and text querying.
-- Automated insight generation.
-- Interactive data visualizations.
-- Accessible data analysis beyond English.
 
-`NLP` `LLM` `PYTHON` `DATA VISUALIZATION` `VOICE AI`
+- Voice and text querying in preferred regional languages.
+- Automated insight generation and visual chart responses.
+- Designed to make data analysis accessible beyond English-speaking users.
+
+**TECHNOLOGY STACK**
+
+`NLP` `LLM` `Python` `Data Visualization` `Voice Interface`
 
 ---
 
-## 03 — NAGARAM
+### PROJECT 03 — CIVIC TECH PLATFORM
 
-**SMART CIVIC INFRASTRUCTURE PLATFORM**
+# NAGARAM
 
-A smart civic platform connecting streets, citizens, and civic issues to convert reported problems into actionable insights.
+**Smart Civic Infrastructure Platform**
+
+A smart civic infrastructure platform connecting streets, citizens, and civic issues to convert problems into actionable insights for smarter city development.
 
 **KEY CONTRIBUTIONS**
-- Unified civic issue reporting.
-- Civic data and actionable insights.
-- Smart city-focused digital experience.
 
-`FULL STACK` `CIVIC DATA` `UI/UX`
+- Connects streets, citizens, and civic issues in one unified flow.
+- Converts reported civic problems into actionable insights.
+- Supports smarter city development through civic data.
+
+**TECHNOLOGY STACK**
+
+`Full-Stack Web` `Civic Data` `UI/UX`
 
 ---
 
-## 04 — AI ROBOTIC ARM
+### PROJECT 04 — IN DEVELOPMENT
 
-**CNN-BASED MATERIAL & OBJECT RECOGNITION**
+# AI ROBOTIC ARM
 
-Developing an intelligent robotic arm with a CAD-modeled mechanical structure and CNN-based image classification.
+**CNN-Based Material & Object Recognition**
+
+Developing an AI-powered robotic arm with a CAD-modeled structure, using CNN-based image classification for material and object recognition.
 
 **KEY CONTRIBUTIONS**
-- CAD-modeled robotic arm structure.
-- CNN-based classification pipeline.
-- Recognition of fabric, metal, plastic, wood, glass and other materials.
 
-`PYTHON` `CNN` `COMPUTER VISION` `DEEP LEARNING` `CAD`
+- CAD-modeled robotic arm mechanical structure.
+- CNN-based image classification pipeline.
+- Material and object recognition.
+
+**RECOGNITION CATEGORIES**
+
+`Fabric` `Metal` `Plastic` `Wood` `Glass` `Other Materials`
+
+**TECHNOLOGY STACK**
+
+![Python](https://img.shields.io/badge/Python-641E32?style=flat-square&logo=python&logoColor=FFF5E8)
+
+`CNN` `Computer Vision` `Deep Learning` `CAD`
 
 ---
+
+## `04 / GITHUB ACTIVITY`
 
 <div align="center">
 
-`04 / CURRENT OPERATIONS`
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=sujithtech07&show_icons=true&hide_border=true&bg_color=FFF5E8&title_color=641E32&text_color=55443C&icon_color=8B354B" />
 
-</div>
+<br/><br/>
 
-## CURRENTLY EXPLORING
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujithtech07&layout=compact&hide_border=true&bg_color=FFF5E8&title_color=641E32&text_color=55443C" />
 
-| AREA | FOCUS |
-|:---|:---|
-| Artificial Intelligence | AI Integration |
-| Development | Full-Stack Applications |
-| Machine Learning | NLP & LLMs |
-| Computer Vision | Image Classification |
+<br/><br/>
 
----
-
-<div align="center">
-
-`05 / GITHUB INTELLIGENCE`
-
-# DEVELOPER ANALYTICS
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sujithtech07&show_icons=true&hide_border=true&bg_color=050805&title_color=B8F747&icon_color=B8F747&text_color=F5F5F0&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujithtech07&layout=compact&hide_border=true&bg_color=050805&title_color=B8F747&text_color=F5F5F0" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=sujithtech07&hide_border=true&background=050805&ring=B8F747&fire=B8F747&currStreakLabel=B8F747&sideLabels=F5F5F0&dates=A6A6A6&currStreakNum=F5F5F0&sideNums=F5F5F0" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sujithtech07&bg_color=050805&color=B8F747&line=B8F747&point=F5F5F0&area=true&hide_border=true" width="100%"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=sujithtech07&hide_border=true&background=FFF5E8&ring=641E32&fire=8B354B&currStreakLabel=641E32&sideLabels=641E32&currStreakNum=55443C&sideNums=55443C&dates=806A5D" />
 
 </div>
 
 ---
 
+## `05 / CONNECT WITH ME`
+
 <div align="center">
 
-`06 / ESTABLISH CONNECTION`
+<a href="https://www.linkedin.com/in/sujith-ss-09a356380/">
+<img src="https://img.shields.io/badge/LINKEDIN-641E32?style=for-the-badge&logo=linkedin&logoColor=FFF5E8"/>
+</a>
 
-# LET'S BUILD SOMETHING EXTRAORDINARY.
+<a href="https://sujith-portfolio-sepia.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-641E32?style=for-the-badge&logo=vercel&logoColor=FFF5E8"/>
+</a>
 
-**Ideas are everywhere. Execution makes the difference.**
+<a href="mailto:sujithwork25@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-641E32?style=for-the-badge&logo=gmail&logoColor=FFF5E8"/>
+</a>
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-B8F747?style=for-the-badge&logo=vercel&logoColor=050605)](https://sujith-portfolio-sepia.vercel.app)
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111811?style=for-the-badge&logo=linkedin&logoColor=B8F747)](https://www.linkedin.com/in/sujith-ss-09a356380/)
-[![Gmail](https://img.shields.io/badge/EMAIL-111811?style=for-the-badge&logo=gmail&logoColor=B8F747)](mailto:sujithwork25@gmail.com)
+**OPEN TO LEARNING · BUILDING · COLLABORATING**
 
 <br/>
 
-<sub>DESIGNED & ENGINEERED BY SUJITH S.S. · 2026</sub>
+<sub>Turning imagination into innovation, one project at a time.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8F747,50:42651B,100:020402&height=130&section=footer" width="100%"/>
+<br/><br/>
+
+`© 2026 SUJITH S.S. — DESIGNED WITH CURIOSITY. BUILT WITH CODE.`
 
 </div>
+
 
