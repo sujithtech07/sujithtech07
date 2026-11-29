@@ -7,6 +7,10 @@
 
 <br/>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sujithtech07/sujithtech07/main/sujith-banner-typing.svg" alt="Sujith S.S. - Aspiring Software Engineer" width="100%" />
+</div>
+
 <h3>ASPIRING SOFTWARE ENGINEER</h3>
 
 <code>AI & DATA SCIENCE</code> · <code>FULL-STACK DEVELOPER</code>
