@@ -3,7 +3,7 @@
 <!-- HERO: animated typing banner (name, role, skills all typed) -->
 <img src="https://raw.githubusercontent.com/sujithtech07/sujithtech07/main/sujith-banner-typing.svg"
      width="100%"
-     alt="Sujith S.S. - Aspiring Software Engineer | AI & Data Science / Full-Stack Developer" />
+     alt="Sujith S.S. - Software Engineer | AI & Data Science / Full-Stack Developer" />
 
 <!-- Want your GIF banner instead? Delete the SVG block above and uncomment this:
 <img src="./assets/sujith-cinematic-banner-no-box-optimized.gif" width="100%" alt="Sujith S.S. Cinematic Banner" />
