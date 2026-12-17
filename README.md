@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./sujith-github-banner-minimal.gif" alt="Sujith S.S." width="100%">
+  <img src="./GIT%20banner.gif" alt="Sujith S.S." width="100%">
 </p>
 
 <p align="center">
