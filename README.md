@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Sujith S.S. - Software Developer | AI Engineer" width="100%" />
 
 <img src="./github-banner%20sujith.gif" alt="Sujith S.S. - Software Developer | AI Engineer" width="100%" />
 
