@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Sujith S.S. - Software Developer | AI Engineer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3200&pause=1200&color=FFB45E&background=1A0B16&center=true&vCenter=true&width=760&height=70&lines=Always+Learning...;Dream.+Code.+Deploy.+Repeat.;Code+%7C+Build+%7C+Innovate;Turning+Ideas+into+Impact" alt="Typing animation" />
+<img src="./github-banner%20sujith.gif" alt="Sujith S.S. - Software Developer | AI Engineer" width="100%" />
 
 </div>
 
